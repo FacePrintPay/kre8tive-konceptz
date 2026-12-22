@@ -1,0 +1,21 @@
+{
+  "repo": "FacePrintPay/kre8tive-konceptz",
+  "stack": [
+    ".json(7)",
+    ".md(3)",
+    ".yml(3)",
+    ".html(3)"
+  ],
+  "what_it_does": "Sovereign AI \u2014 Kre8tive-Konceptz | Constellation-25",
+  "file_count": 21,
+  "gh_pages_url": "https://faceprintpay.github.io/kre8tive-konceptz/",
+  "total_recall_matches": [
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/Kre8tive-Konceptz/README.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/c25-sovereign-product/src/Kre8tive-Konceptz/README.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/kre8tive-konceptz/README.md",
+    "recovered://ALL-FILES/termux_home/github_sync/Kre8tive-Konceptz/README.md",
+    "recovered://ALL-FILES/termux_home/github_sync/c25-sovereign-product/src/Kre8tive-Konceptz/README.md",
+    "recovered://ALL-FILES/termux_home/github_sync/kre8tive-konceptz/README.md"
+  ],
+  "synced_at": "2026-12-21T21:24:03.279671"
+}
